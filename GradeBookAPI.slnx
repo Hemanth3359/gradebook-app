@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GradeBookAPI.Tests/GradeBookAPI.Tests.csproj" />
+  <Project Path="GradeBookAPI/GradeBookAPI.csproj" />
+</Solution>
